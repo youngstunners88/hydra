@@ -1346,3 +1346,8 @@
 {"kind":"decision","record":{"id":"d671","action":"wallet_promotion@heuristic","answer":"0x0e23d7c52c8d73cbb3d5bf3fa982a6da5ddd68e8:watchlisted->trusted","confidence":0.5396,"route":"escalated","thresholdVersion":1,"tauAtDecision":0.7,"at":1797474225153,"outcome":null,"outcomeAt":null,"note":"pulsechain-rpc-value-transfers 124431.146752 PLS @ 2026-12-17T02:23:15.000Z"}}
 {"kind":"decision","record":{"id":"d672","action":"wallet_promotion@heuristic","answer":"0x40f6a366af027ad993aebe51e77b973236ad4d5e:watchlisted->trusted","confidence":0.8301,"route":"auto","thresholdVersion":1,"tauAtDecision":0.7,"at":1797474225153,"outcome":null,"outcomeAt":null,"note":"pulsechain-rpc-value-transfers 100000000 PLS @ 2026-12-17T02:23:05.000Z"}}
 {"kind":"decision","record":{"id":"d673","action":"wallet_promotion@heuristic","answer":"0x797b949ebc1862213772e4ba08eebda86f6da18c:watchlisted->trusted","confidence":0.5301,"route":"escalated","thresholdVersion":1,"tauAtDecision":0.7,"at":1797474225154,"outcome":null,"outcomeAt":null,"note":"pulsechain-rpc-value-transfers 100000 PLS @ 2026-12-17T02:23:05.000Z"}}
+{"kind":"outcome","id":"d670","outcome":true,"outcomeAt":1797500864672}
+{"kind":"outcome","id":"d671","outcome":false,"outcomeAt":1797500864863}
+{"kind":"outcome","id":"d672","outcome":true,"outcomeAt":1797500865054}
+{"kind":"outcome","id":"d673","outcome":true,"outcomeAt":1797500865244}
+{"kind":"decision","record":{"id":"d674","action":"wallet_promotion@heuristic","answer":"0x72d04f7b88c91e3c73bb7b11fa0d4ec247f94c2e:watchlisted->trusted","confidence":0.6301,"route":"escalated","thresholdVersion":1,"tauAtDecision":0.7,"at":1797500866661,"outcome":null,"outcomeAt":null,"note":"pulsechain-rpc-value-transfers 1000000 PLS @ 2026-12-17T09:47:35.000Z"}}
